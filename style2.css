@@ -1,0 +1,43 @@
+*{
+    background-image: url("image.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed ;
+    background-size: 100%;
+    background-color: white;
+}
+
+
+h3{
+
+  color: beige;
+  font-family: Verdana, Geneva, Tahoma, sans-serif ;
+
+}
+#myid{
+    color: aquamarine;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.myclass{
+    color:royalblue;
+}
+#color{
+    height: 100%;
+background-image:linear-gradient(to top right, red,aquamarine,lightpink,royalblue,violet);
+
+}
+
+
+#key{
+font-size: large;
+height: 500px;
+width: 500px;
+animation-name: color;
+animation-duration: 15s;
+}
+@keyframes color{
+    10% {background-image: linear-gradient(to top right,red,yellow,lightpink,gold,skyblue);}
+    30%{background-image: url(radius.png);}
+    50% {background-image: url(pic.png);}
+}
+
